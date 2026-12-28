@@ -1,0 +1,62 @@
+/**
+ * @name Pudra Rosé 💗
+ * @description Discord için pudra pembe, divasal tema. Vencord/BetterDiscord ile çalışır.
+ * @author Pembe Masaüstü
+ * @version 1.0.0
+ */
+
+:root,
+.theme-dark,
+.theme-light {
+  /* zeminler */
+  --background-primary:        #fff1f6;
+  --background-secondary:      #ffe6f0;
+  --background-secondary-alt:  #ffdbe9;
+  --background-tertiary:       #ffdbe9;
+  --background-floating:       #fff7fb;
+  --background-mobile-primary: #fff1f6;
+  --background-mobile-secondary:#ffe6f0;
+  --background-nested-floating:#fff7fb;
+  --channeltextarea-background:#ffe6f0;
+  --background-modifier-hover: #ffd7e7;
+  --background-modifier-selected:#ffccdf;
+  --background-modifier-active:#ffc2d9;
+
+  /* yeni (bases) tokenlar */
+  --bg-overlay-3: #ffe6f0;
+  --bg-overlay-app-frame: #ffdbe9;
+  --bg-base-lower: #ffdbe9;
+  --bg-base-low:   #ffe6f0;
+  --bg-base-primary:#fff1f6;
+
+  /* yazı */
+  --text-normal:   #4a2338;
+  --text-default:  #4a2338;
+  --text-muted:    #9c6f86;
+  --header-primary:#3d1b2e;
+  --header-secondary:#7a4c63;
+  --interactive-normal:#7a4c63;
+  --interactive-hover: #d85c97;
+  --interactive-active:#c0417f;
+  --channels-default:  #8a5a74;
+
+  /* marka / vurgu = pembe */
+  --brand-experiment: #e86fa6;
+  --brand-500: #e86fa6;
+  --brand-560: #d85c97;
+  --brand-600: #c0417f;
+  --button-filled-brand-background:#e86fa6;
+  --button-filled-brand-background-hover:#d85c97;
+  --text-link: #c0417f;
+  --mention-foreground: #c0417f;
+  --mention-background: #ffd3e6;
+
+  /* seçili kanal */
+  --channels-default: #8a5a74;
+  --status-online: #e86fa6;
+}
+
+/* yumuşak köşeler + pembe kaydırma çubuğu */
+::-webkit-scrollbar-thumb { background: #e9a7c6 !important; border-radius: 10px !important; }
+::-webkit-scrollbar-track { background: transparent !important; }
+[class*="chatContent"], [class*="container_"] { border-radius: 14px; }

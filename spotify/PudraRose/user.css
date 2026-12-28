@@ -1,0 +1,5 @@
+/* Pudra Rosé — küçük rötuşlar */
+.main-trackList-rowSectionStart,
+.main-card-card { border-radius: 14px; }
+.main-nowPlayingBar-nowPlayingBar { border-top: 1px solid #f3b9d1; }
+::-webkit-scrollbar-thumb { background: #e9a7c6; border-radius: 10px; }
