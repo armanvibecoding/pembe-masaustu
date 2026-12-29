@@ -60,9 +60,22 @@ Spicetify, Spotify masaüstü uygulamasını temalamanın standart yoludur.
    ```
    Spotify yeniden başlar, pudra pembe olur.
 
-## 4. Son kontrol (kullanıcıya göster)
+## 4. Hareketli Bibble duvar kâğıdı (Lively) 🫧
+Pembe gökyüzünde yüzlerce minik **Bibble**'ın süzüldüğü canlı duvar kâğıdı. Performans dostu (30fps tavan, tam ekran oyunda durur).
+
+1. Lively Wallpaper'ı kur: `winget install -e --id rocksdanister.LivelyWallpaper`
+2. Lively'yi bir kez aç (sistem tepsisine yerleşir), sonra canlı duvar kâğıdını ayarla:
+   ```powershell
+   $lively = "$env:LOCALAPPDATA\Programs\Lively Wallpaper\Livelycu.exe"
+   & $lively setwp --file "$((Resolve-Path .\duvar-canli\index.html).Path)"
+   ```
+   (Livelycu bulunamazsa: Lively penceresinde **+** > `duvar-canli\index.html` dosyasını seç.)
+3. Lively > Ayarlar > Performans: **"Tam ekran uygulama açıkken duraklat"** açık olsun.
+Zayıf PC'de daha da hafif: `duvar-canli\index.html` içindeki `var FPS = 30;` satırını `24` yap.
+
+## 5. Son kontrol (kullanıcıya göster)
 - Bar: ekranın altında, açık pembe. Saat/hava/müzik görünüyor mu?
-- Duvar kâğıdı: pudra pembe, ışıltılı.
+- Duvar kâğıdı: hareketli, pembe gökyüzünde yüzen Bibble'lar (Lively çalışıyorsa).
 - Discord: açık pembe arka plan.
 - Spotify: açık pembe arayüz.
 Hepsi tamamsa "💗 Masaüstün hazır" de.
